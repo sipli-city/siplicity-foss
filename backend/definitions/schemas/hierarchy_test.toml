@@ -1,0 +1,11 @@
+namespace = "test"
+# name = "single root" - could have a name at this level for a single rooted tree
+fields = [
+    "simple",
+    { name = "parent", fields = [
+        "simple child",
+        { name = "another parent", namespace = "change lower level ns, inherit downwards", fields = [
+            "enough",
+        ] },
+    ] },
+]
