@@ -22,6 +22,7 @@ class RecordsPage extends ConsumerWidget {
             child: Row(children: [
           Expanded(
               child: Container(
+                  color: Colors.white,
                   padding: const EdgeInsets.only(top: 8.0),
                   alignment: Alignment.topLeft,
                   child:
@@ -52,6 +53,7 @@ class RecordsPage extends ConsumerWidget {
               )),
           Expanded(
               child: Container(
+                  color: Colors.white,
                   padding: const EdgeInsets.only(top: 8.0),
                   alignment: Alignment.topLeft,
                   child: SingleChildScrollView(child: OutputRecordsTree())))
