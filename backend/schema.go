@@ -28,7 +28,7 @@ func makeMeta(ns string, ss Schema) *pb.Metadata {
 }
 
 func (ss Schema) toMetadata() []*pb.Metadata {
-	if len(ss.Fields) == 0 || ss.Name == "" {
+	if len(ss.Fields) == 0 || ss.Name != "" {
 		return []*pb.Metadata{makeMeta("", ss)}
 	}
 	m := makeMeta("", ss)
