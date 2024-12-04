@@ -9,6 +9,8 @@ import (
 	pb "github.com/sipli-city/siplicity/protogen/siplicityv1"
 )
 
+const modifiedField = "FileModifiedTime"
+
 func fileinfoSchema() *pb.Metadata {
 	return &pb.Metadata{
 		Field: &pb.Field{

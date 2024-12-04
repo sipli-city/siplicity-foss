@@ -13,6 +13,8 @@ import (
 	"golang.org/x/sys/windows"
 )
 
+const modifiedField = "LastWriteTime"
+
 func fileinfoSchema() *pb.Metadata {
 	return &pb.Metadata{
 		Field: &pb.Field{
