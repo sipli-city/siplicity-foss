@@ -116,6 +116,14 @@ func getField(meta []*pb.Metadata, path *pb.FieldPath) *pb.Field {
 	return p[0].GetField()
 }
 
+func getValue(meta []*pb.Metadata, path *pb.FieldPath) string {
+	f := getField(meta, path)
+	if f == nil {
+		return ""
+	}
+	return f.Value
+}
+
 func makePath(entries [][2]string, indexes []int32) *pb.FieldPath {
 	e := make([]*pb.FieldPath_Entry, len(entries))
 	for i, v := range entries {

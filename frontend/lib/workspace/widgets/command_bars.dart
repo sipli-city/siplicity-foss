@@ -288,6 +288,16 @@ class OutputCommandBar extends ConsumerWidget {
                                 Flyout.of(context).close();
                               },
                             ),
+                            MenuFlyoutItem(
+                              leading: const Icon(FluentIcons.rocket),
+                              text: const Text('NAA'),
+                              onPressed: () async {
+                                ref
+                                    .read(outputRecordsProvider.notifier)
+                                    .putAction(action: "naa");
+                                Flyout.of(context).close();
+                              },
+                            ),
                           ]);
                         });
                   }),
