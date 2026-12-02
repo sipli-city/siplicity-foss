@@ -1,7 +1,7 @@
-[preservica]
+[schema]
 namespace = "dc:element"
 fields = [
-    "file or folder name", # auto
+    #"file or folder name", # auto
     "Contributor",
     "Coverage",
     "Creator",
