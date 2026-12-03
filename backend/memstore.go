@@ -40,6 +40,7 @@ func NewMemStore() *MemStore {
 	}
 	m.lTree = newTree(INPUT_GRAPH, sortIDs(m, pb.GraphType_GRAPH_TYPE_INPUT))
 	m.rTree = newTree(OUTPUT_GRAPH, sortIDs(m, pb.GraphType_GRAPH_TYPE_OUTPUT))
+	AGRkMS.Apply(m)
 	return m
 }
 

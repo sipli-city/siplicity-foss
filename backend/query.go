@@ -17,7 +17,7 @@ func modQuery(val string) queryFunc {
 			if rec.GetTyp() != pb.RecordType_RECORD_TYPE_FILE {
 				return false
 			}
-			mnths := getFieldValues(rec.GetMetadata(), &pb.FieldPath{Entries: []*pb.FieldPath_Entry{{Name: "LastWriteTime"}}})
+			mnths := getFieldValues(rec.GetMetadata(), &pb.FieldPath{Entries: []*pb.FieldPath_Entry{{Name: modifiedField}}})
 			if len(mnths) < 1 || len(mnths[0]) < 6 {
 				return false
 			}
