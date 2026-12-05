@@ -31,6 +31,8 @@ func Job(action string, filter string, store Store) error {
 		return nil
 	case "bagit":
 		return Bagit(filter, store)
+	case "naa":
+		return NAA(filter, store)
 	case "uuid4":
 		gen := uuid.NewGen()
 		act = &uuidAction{gen: gen, version: "v4", fn: gen.NewV4}
